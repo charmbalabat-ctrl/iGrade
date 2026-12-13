@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Rafael De Gracia",
+    "email": "teacher1@msun.ids",
+    "role": "Teacher",
+    "id": "28810d2f-796b-407c-b2b5-d61aa6888ac0",
+    "status": "Active",
+    "passwordHash": "$2a$12$xseu0qTBfhIF8Gd2Vpznt.UEzToXoDcjygvCWGf68WKFmvc.e1nuq"
+  },
+  {
+    "name": "Mary S. Mendoza",
+    "email": "teacher2@msun.ids",
+    "role": "Teacher",
+    "id": "9d0771cc-d1a5-4b77-9c03-ff8417e2b673",
+    "status": "Active",
+    "passwordHash": "$2a$12$xseu0qTBfhIF8Gd2Vpznt.UEzToXoDcjygvCWGf68WKFmvc.e1nuq"
+  },
+  {
+    "name": "Charm Balabat",
+    "email": "teacher3@msun.ids",
+    "role": "Teacher",
+    "id": "80e3fc12-eba0-4372-9e61-f4cf328d246e",
+    "status": "Active",
+    "passwordHash": "$2a$12$xseu0qTBfhIF8Gd2Vpznt.UEzToXoDcjygvCWGf68WKFmvc.e1nuq"
+  },
+  {
+    "name": "Academic Head 1",
+    "email": "head1@msun.ids",
+    "role": "Academic Head",
+    "id": "e43e4076-9c29-475b-91ac-66bc9e996f8a",
+    "status": "Active",
+    "passwordHash": "$2a$12$xseu0qTBfhIF8Gd2Vpznt.UEzToXoDcjygvCWGf68WKFmvc.e1nuq"
+  },
+  {
+    "name": "Academic Head 2",
+    "email": "head2@msun.ids",
+    "role": "Academic Head",
+    "id": "573f4d60-ee88-47a2-8b55-22d7b5287c19",
+    "status": "Active",
+    "passwordHash": "$2a$12$xseu0qTBfhIF8Gd2Vpznt.UEzToXoDcjygvCWGf68WKFmvc.e1nuq"
+  },
+  {
+    "name": "Academic Head 3",
+    "email": "head3@msun.ids",
+    "role": "Academic Head",
+    "id": "cb8e12ad-d640-453c-8b50-0c7fc593c9e5",
+    "status": "Active",
+    "passwordHash": "$2a$12$xseu0qTBfhIF8Gd2Vpznt.UEzToXoDcjygvCWGf68WKFmvc.e1nuq"
+  },
+  {
+    "name": "Administrator 1",
+    "email": "admin1@msun.ids",
+    "role": "Administrator",
+    "id": "a1dd14f8-0897-4d55-bfb1-cce5a8f29fe9",
+    "status": "Active",
+    "passwordHash": "$2a$12$xseu0qTBfhIF8Gd2Vpznt.UEzToXoDcjygvCWGf68WKFmvc.e1nuq"
+  },
+  {
+    "name": "Administrator 2",
+    "email": "admin2@msun.ids",
+    "role": "Administrator",
+    "id": "b92a9daf-c07b-4906-a339-c018b2ebd64c",
+    "status": "Active",
+    "passwordHash": "$2a$12$xseu0qTBfhIF8Gd2Vpznt.UEzToXoDcjygvCWGf68WKFmvc.e1nuq"
+  },
+  {
+    "name": "Administrator 3",
+    "email": "admin3@msun.ids",
+    "role": "Administrator",
+    "id": "91a51bb2-2ca3-4c0d-96ab-6196ee374d5b",
+    "status": "Active",
+    "passwordHash": "$2a$12$xseu0qTBfhIF8Gd2Vpznt.UEzToXoDcjygvCWGf68WKFmvc.e1nuq"
+  }
+]
