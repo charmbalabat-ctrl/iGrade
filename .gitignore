@@ -16,3 +16,6 @@ data/*.tmp
 
 # System files
 .DS_Store
+
+data/*.json
+data/*.tmp
