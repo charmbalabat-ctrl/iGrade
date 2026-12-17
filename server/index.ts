@@ -10,6 +10,7 @@ import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 
 const app = express();
+app.set('trust proxy', 1);
 const PORT = Number(process.env.PORT ?? 4000);
 const DATA_DIR = path.resolve(process.env.DATA_DIR ?? './data');
 const USERS_FILE = path.join(DATA_DIR, 'users.json');
@@ -144,4 +145,12 @@ app.get('/api/users', requireAuth, async (req: AuthRequest, res) => {
   res.json({ users: users.map(publicUser) });
 });
 
-app.listen(PORT, '0.0.0.0', () => console.log(`iGrade Express API listening on http://localhost:${PORT}`));
+// Local development: start the Express server normally.
+// Vercel: export the Express app as a serverless function.
+if (!process.env.VERCEL) {
+  app.listen(PORT, '0.0.0.0', () => {
+    console.log(`iGrade Express API listening on http://localhost:${PORT}`);
+  });
+}
+
+export default app;
